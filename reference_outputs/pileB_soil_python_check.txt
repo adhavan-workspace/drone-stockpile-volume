@@ -1,0 +1,20 @@
+=== Stockpile volume check ===
+DSM pixel size            : 0.050 m
+Outline area              : 218.3 m2  (0 empty DSM pixels inside)
+Base plane                : slope 2.24 %, fitted to 25526 pixels in a 1.0 m ring
+Ground roughness in ring  : +/- 0.15 m (standard deviation about the plane)
+Max height above base     : 2.35 m
+Pile side slopes          : median 25 deg, steepest 10% above 36 deg (loose soil rests at about 30-37 deg)
+FILL volume (pile)        : 184.7 m3
+CUT volume (below base)   : 0.2 m3
+NET volume = LOOSE volume : 184.4 m3
+Base-level uncertainty    : +/- 4.2 m3 (plane standard error 0.019 m x area)
+Toe test, outline 0.5 m in : 172.5 m3
+Toe test, outline 0.5 m out: 193.5 m3
+Defendable range (loose)  : 168 to 198 m3
+--- Conversions (factors you supplied) ---
+BANK (in-situ) volume     : 147.6 m3  = loose / (1 + 0.25)
+COMPACTED fill volume     : 132.8 m3  = bank x (1 - 0.10)
+Weight                    : 280 t  = bank x 1.90 t/m3
+Truck loads               : 18.4 loads of 10 m3 loose (round up: 19)
+Saved picture: ../reference_outputs/pileB_soil_python_check.png

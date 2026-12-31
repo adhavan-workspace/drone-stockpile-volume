@@ -1,0 +1,7 @@
+numpy
+scipy
+rasterio
+shapely>=2.0
+pyproj
+matplotlib
+exifread

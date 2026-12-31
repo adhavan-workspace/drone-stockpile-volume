@@ -1,0 +1,9 @@
+=== Cross-section and level-grid check ===
+Pile length along axis      : 23.5 m, 25 sections every 1.0 m (last one at the pile end)
+Largest section area        : 12.87 m2 at chainage 7.0 m
+Average-end-area volume     : 184.4 m3
+Prismoidal (Simpson) volume : 184.5 m3
+Spot-level grid (1.0 m)     : 184.6 m3 from 218 levels
+DSM full-grid (all pixels)  : 184.4 m3 (same as volume_check.py NET)
+Section table written to /mnt/project-files/adhavan/05-drone-volume/reference_outputs/pileB_sections.csv
+Saved picture: /mnt/project-files/adhavan/05-drone-volume/reference_outputs/pileB_cross_sections.png
